@@ -8,7 +8,7 @@ O projeto consiste em um sistema web para leitores e colecionadores de livros, q
 
 **Desenvolvimento e requisitos**
 *  Os requisitos e a aplicação foram elaborados com apoio de IA Generativa.
-*  Foi construído o [Plano de Testes](https://github.com/ledapires/portfolio/wiki/Plano-e-Estrat%C3%A9gia-de-Testes-Adaptada) e definidos os Casos de Teste.
+*  Foi construído o [Plano de Testes](https://github.com/ledapires/portfolio/wiki/Plano-e-Estrat%C3%A9gia-de-Testes-Adaptada) e definidos os Casos de Teste, por exemplo um [Caso de Teste 1](https://github.com/ledapires/portfolio/wiki/Caso-de-Teste-1).
 
 **Testes realizados**
 * Testes manuais foram executados para validação das funcionalidades;
