@@ -1,4 +1,4 @@
-# Sobre o projeto
+# Portfólio Pessoal ‐ Cadastro de Livros
 
 Este é meu primeiro portfólio pessoal, desenvolvido a partir de um desafio proposto na **Mentoria 2.0** com **Júlio de Lima** (Turma 1).
 O projeto consiste em um sistema web para leitores e colecionadores de livros, que permite:
