@@ -13,4 +13,4 @@ O projeto consiste em um sistema web para leitores e colecionadores de livros, q
 **Testes realizados**
 * Testes manuais foram executados para validação das funcionalidades, como no exemplo do [Caso de Teste 1](https://github.com/ledapires/portfolio/wiki/Caso-de-Teste-1), [Teste Exploratórios](https://github.com/ledapires/portfolio/wiki/Relat%C3%B3rio-de-Sess%C3%A3o) e [Defeito](https://github.com/ledapires/portfolio/wiki/Defeito);
 * Testes automatizados funcionais foram implementados, com relatório disponível em Mochawesome (gerado após execução);
-* Também foi realizado um teste de performance com K6, validando a quantidade de acessos simultâneos ao sistema.
+* Também foi realizado um teste de performance com K6, validando a quantidade de acessos simultâneos ao sistema, como está no [github](https://github.com/ledapires/portfolio/tree/master).
